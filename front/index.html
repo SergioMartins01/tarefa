@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Pedidos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🛒 Sistema de Pedidos</h1>
+
+<nav>
+  <button onclick="showTab('users')">Clientes</button>
+  <button onclick="showTab('products')">Produtos</button>
+  <button onclick="showTab('orders')">Pedidos</button>
+</nav>
+
+<div id="content">
+
+  <!-- CLIENTES -->
+  <section id="users" class="tab">
+    <h2>Clientes</h2>
+
+    <input id="userNome" placeholder="Nome">
+    <input id="userEmail" placeholder="Email">
+    <input id="userSaldo" placeholder="Saldo" type="number">
+    <button onclick="createUser()">Cadastrar</button>
+
+    <ul id="userList"></ul>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section id="products" class="tab hidden">
+    <h2>Produtos</h2>
+
+    <input id="prodNome" placeholder="Nome">
+    <input id="prodPreco" placeholder="Preço" type="number">
+    <input id="prodEstoque" placeholder="Estoque" type="number">
+    <button onclick="createProduct()">Cadastrar</button>
+
+    <ul id="productList"></ul>
+  </section>
+
+  <!-- PEDIDOS -->
+  <section id="orders" class="tab hidden">
+    <h2>Pedidos</h2>
+
+    <input id="orderUserId" placeholder="ID do usuário">
+    <input id="orderProductId" placeholder="ID do produto">
+    <input id="orderQtd" placeholder="Quantidade" type="number">
+    <button onclick="createOrder()">Criar Pedido</button>
+
+    <ul id="orderList"></ul>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
